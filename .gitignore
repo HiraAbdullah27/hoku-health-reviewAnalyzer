@@ -1,0 +1,32 @@
+# Environment variables (IMPORTANT - API keys yahan hain)
+.env
+.env.local
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# IDE/Editor files
+.vscode/
+.idea/
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Distribution/packaging
+build/
+dist/
+*.egg-info/
